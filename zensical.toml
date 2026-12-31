@@ -2,7 +2,7 @@
 site_name = "GrayCoder (VCL)"
 site_url = "https://richelbilderbeek.github.io/GrayCoderVcl/"
 repo_url = "https://github.com/richelbilderbeek/GrayCoderVcl"
-edit_uri = "blob/master/docs/"
+edit_uri = "blob/main/docs/"
 
 # Count visitors per page with GoatCounter, see docs/javascripts/goatcounter.js
 extra_javascript = [
